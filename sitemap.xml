@@ -4,4 +4,6 @@
   <url><loc>https://thepolycrafted.com/work.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://thepolycrafted.com/studio.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://thepolycrafted.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thepolycrafted.com/journal.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://thepolycrafted.com/journal-commission-custom-painting.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
