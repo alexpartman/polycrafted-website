@@ -11,6 +11,7 @@ NAV = '''<nav class="nav" aria-label="Main">
     <ul>
       <li><a href="work.html">Work</a></li>
       <li><a href="studio.html">Studio</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="right"><a class="btn sm" href="contact.html">Contact</a><button class="nav-toggle" aria-expanded="false">Menu</button></div>
