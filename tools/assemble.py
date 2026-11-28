@@ -34,7 +34,11 @@ FOOTER = '''<footer>
   </div>
   <div class="wrap legal mono"><span>&copy; <span data-year>2026</span> The Polycrafted Art Studio. All rights reserved.</span><span>Los Angeles, California</span></div>
 </footer>
-<script src="js/main.js"></script>'''
+<form name="chat-lead" method="POST" data-netlify="true" netlify-honeypot="website" hidden>
+  <input type="text" name="name"><input type="email" name="email"><input type="tel" name="phone"><input type="text" name="note"><input type="text" name="project"><input type="text" name="role"><input type="text" name="page"><textarea name="transcript"></textarea><input type="text" name="website">
+</form>
+<script src="js/main.js"></script>
+<script src="js/chat.js" defer></script>'''
 
 HEAD = '''<!doctype html>
 <html lang="en">
