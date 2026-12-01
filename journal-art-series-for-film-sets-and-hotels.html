@@ -51,6 +51,9 @@
 <style>
 .ar-head{max-width:860px;margin:0 auto;padding:clamp(64px,9vw,140px) var(--gutter) clamp(28px,4vw,48px)}
 .ar-head .mono{display:block;margin-bottom:24px}
+.ar-back{display:inline-block;margin-bottom:28px;padding:10px 16px;border:1px solid var(--line);font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);transition:background .2s,color .2s,border-color .2s}
+.ar-back:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sd-more a.all{border-bottom:0;margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 .ar-head h1{font-size:clamp(34px,4.6vw,64px);max-width:none}
 .ar-head .lede{margin-top:24px;max-width:60ch}
 .ar{max-width:860px;margin:0 auto;padding:0 var(--gutter)}
@@ -98,7 +101,8 @@
 <div class="ar-wrap">
 <div class="ar-main">
 <header class="ar-head">
-  <span class="mono"><a href="journal.html">Journal</a> &middot; Series</span>
+  <a class="ar-back" href="journal.html">&larr; The Journal</a>
+  <span class="mono">Hospitality and production &middot; 2 min read</span>
   <h1>Creating a series of works for a film set or a hotel</h1>
   <p class="lede">Some projects do not need a painting. They need a body of work: the collection of a fictional artist for a film, the art of a private home on a television set, forty rooms and a lobby that must feel like one place. Buying pieces one at a time cannot produce that. Commissioning a series can.</p>
 </header>
@@ -142,6 +146,7 @@
     <a href="journal-art-for-home-staging.html">Art for home staging: what works in a listing</a>
     <a href="journal-commissioning-a-mural.html">Commissioning a mural: what to plan before the first brushstroke</a>
     <a href="journal-art-for-a-hotel-lobby.html">Art for a hotel lobby: how to choose the piece guests remember</a>
+    <a class="all" href="journal.html">&larr; All articles</a>
   </div>
 </article>
 </div>

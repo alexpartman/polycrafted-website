@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Journal | The Polycrafted, Los Angeles</title>
-<meta name="description" content="Notes from The Polycrafted Art Studio for interior designers, stagers and architects: how to commission custom art, how to size a painting for a wall, and how large-scale pieces are made.">
+<title>The Journal | Art, Interiors and Commissions | The Polycrafted</title>
+<meta name="description" content="The Polycrafted Journal: art, interior design and the craft of commissioning. Guides and ideas on choosing, sizing, placing and commissioning artwork for homes, hotels, staging and production.">
 <link rel="canonical" href="https://thepolycrafted.com/journal.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Journal | The Polycrafted, Los Angeles">
-<meta property="og:description" content="Notes from The Polycrafted Art Studio for interior designers, stagers and architects: how to commission custom art, how to size a painting for a wall, and how large-scale pieces are made.">
+<meta property="og:title" content="The Journal | Art, Interiors and Commissions | The Polycrafted">
+<meta property="og:description" content="The Polycrafted Journal: art, interior design and the craft of commissioning. Guides and ideas on choosing, sizing, placing and commissioning artwork for homes, hotels, staging and production.">
 <meta property="og:url" content="https://thepolycrafted.com/journal.html">
 <meta property="og:image" content="https://thepolycrafted.com/images/site/og-work.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,117 +29,151 @@
   </div>
 </nav>
 <style>
-.jr-head{max-width:var(--max);margin:0 auto;padding:clamp(64px,9vw,140px) var(--gutter) clamp(32px,4vw,56px)}
-.jr-head h1{font-size:clamp(36px,5vw,72px);max-width:16ch}
-.jr-head p{margin-top:20px;max-width:52ch;font-size:clamp(16px,1.35vw,19px);line-height:1.65;color:var(--ink-2)}
-.jr-list{max-width:var(--max);margin:0 auto;padding:0 var(--gutter) clamp(64px,8vw,120px)}
-.jr-item{display:grid;grid-template-columns:1fr 1.4fr;gap:var(--gutter);align-items:center;padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--line)}
-.jr-item img{width:100%;height:auto;display:block}
-.jr-item .mono{display:block;margin-bottom:14px}
-.jr-item h2{font-size:clamp(26px,3vw,42px);max-width:20ch}
-.jr-item p{margin-top:14px;max-width:52ch;font-size:clamp(16px,1.3vw,18px);line-height:1.6;color:var(--ink-2)}
-.jr-item .more{display:inline-block;margin-top:20px;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
-@media(max-width:820px){.jr-item{grid-template-columns:1fr;gap:20px}}
+.jr-head{max-width:var(--max);margin:0 auto;padding:clamp(56px,8vw,120px) var(--gutter) clamp(24px,3vw,40px)}
+.jr-head .mono{display:block;margin-bottom:18px}
+.jr-head h1{font-size:clamp(48px,8vw,128px);max-width:none;line-height:.95}
+.jr-head p{margin-top:22px;max-width:56ch;font-size:clamp(17px,1.45vw,21px);line-height:1.55;color:var(--ink-2)}
+.jr-filter{max-width:var(--max);margin:0 auto;padding:0 var(--gutter) clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;gap:8px}
+.jr-filter button{padding:10px 16px;border:1px solid var(--line);background:transparent;font-family:inherit;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.jr-filter button:hover{border-color:var(--ink)}
+.jr-filter button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.jr-list{max-width:var(--max);margin:0 auto;padding:0 var(--gutter) clamp(64px,8vw,120px);columns:2;column-gap:clamp(28px,4vw,64px)}
+.jr-item{display:block;break-inside:avoid;margin:0 0 clamp(40px,5vw,72px);padding-top:clamp(20px,2.4vw,32px);border-top:1px solid var(--line)}
+.jr-item[hidden]{display:none}
+.jr-item img{width:100%;height:auto;display:block;margin-bottom:20px}
+.jr-item .mono{display:block;margin-bottom:12px}
+.jr-item h2{font-size:clamp(24px,2.5vw,36px);max-width:22ch;line-height:1.08}
+.jr-item p{margin-top:12px;max-width:50ch;font-size:clamp(15px,1.2vw,17px);line-height:1.6;color:var(--ink-2)}
+.jr-item .more{display:inline-block;margin-top:16px;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.jr-item.feat{column-span:all;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,4vw,64px);align-items:center}
+.jr-item.feat img{margin-bottom:0}
+.jr-item.feat h2{font-size:clamp(32px,4vw,60px);max-width:16ch;line-height:1.02}
+.jr-item.feat p{font-size:clamp(16px,1.35vw,19px)}
+.jr-item.feat .mono::before{content:"Latest \00b7  "}
+.jr-end{border-top:1px solid var(--line);padding:clamp(56px,7vw,104px) var(--gutter);text-align:center}
+.jr-end h2{max-width:none;font-size:clamp(26px,3.2vw,44px)}
+.jr-end p{margin:14px auto 0;max-width:50ch;color:var(--ink-2)}
+.jr-end .btn-row{justify-content:center;margin-top:26px}
+@media(max-width:820px){.jr-list{columns:1}.jr-item.feat{display:block}.jr-item.feat img{margin-bottom:20px}}
 </style>
 
 <section class="jr-head">
-  <div class="mono eyebrow">Journal</div>
-  <h1>Notes from the studio.</h1>
-  <p>Practical guides for the people responsible for an interior: how custom art is commissioned, sized and made.</p>
+  <span class="mono">The Polycrafted</span>
+  <h1>The Journal</h1>
+  <p>Art, interiors and the craft of commissioning. Ideas and practical guides on choosing, sizing, placing and making artwork for the rooms people live and work in.</p>
 </section>
 
-<section class="jr-list">
-  <a class="jr-item" href="journal-commission-custom-painting.html">
+<div class="jr-filter" id="jr-filter" aria-label="Filter articles by topic"></div>
+
+<section class="jr-list" id="jr-list">
+  <a class="jr-item" data-cat="Commissioning" href="journal-commission-custom-painting.html">
     <img src="images/work/swirl-console.jpg" alt="Large black and grey gestural abstract painting above a stone console between two orange armchairs" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; For designers</span>
+      <span class="mono">Commissioning &middot; 3 min read</span>
       <h2>How to commission a custom painting for a client's space</h2>
       <p>What to send the studio, what you see before anything is painted, and how the piece gets from a conversation to the wall.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-what-size-painting-for-a-wall.html">
+  <a class="jr-item" data-cat="Sizing and placement" href="journal-what-size-painting-for-a-wall.html">
     <img src="images/work/harrison-sf.jpg" alt="Large gold, black and blue painting above a curved white sofa in a penthouse living room with a view of the bay" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Sizing</span>
+      <span class="mono">Sizing and placement &middot; 2 min read</span>
       <h2>What size painting for which wall</h2>
       <p>The two thirds rule, hanging height, and what changes on a tall or double-height wall.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-what-drives-the-price-of-a-custom-painting.html">
+  <a class="jr-item" data-cat="Commissioning" href="journal-what-drives-the-price-of-a-custom-painting.html">
     <img src="images/work/swirl-detail.jpg" alt="Close detail of layered grey and white brush strokes on a black ground" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Budget</span>
+      <span class="mono">Commissioning &middot; 2 min read</span>
       <h2>What drives the price of a custom painting</h2>
       <p>Size matters less than you think. Complexity and time matter more. How to read a quote and prepare your client.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-hand-painted-reproduction-vs-print.html">
+  <a class="jr-item" data-cat="Reproduction" href="journal-hand-painted-reproduction-vs-print.html">
     <img src="images/work/swirl-sofa-close.jpg" alt="Close view of the black and white painting above the sofa" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Reproduction</span>
+      <span class="mono">Reproduction &middot; 2 min read</span>
       <h2>Hand-painted reproduction or print: what is the difference</h2>
       <p>Surface, scale, and the freedom to change the image. When a print is enough and when it is not.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-art-series-for-film-sets-and-hotels.html">
+  <a class="jr-item" data-cat="Hospitality and production" href="journal-art-series-for-film-sets-and-hotels.html">
     <img src="images/work/couple-red.jpg" alt="Painting of a seated couple in black, pink and red between two leather chairs" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Series</span>
+      <span class="mono">Hospitality and production &middot; 2 min read</span>
       <h2>Creating a series of works for a film set or a hotel</h2>
       <p>When a project needs ten paintings that belong together, sourcing them one by one does not work.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-art-for-home-staging.html">
+  <a class="jr-item" data-cat="Staging" href="journal-art-for-home-staging.html">
     <img src="images/work/swirl-sofa.jpg" alt="Black and white gestural abstract painting above a beige sofa with rust cushions" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Staging</span>
+      <span class="mono">Staging &middot; 2 min read</span>
       <h2>Art for home staging: what works in a listing</h2>
       <p>Large pieces read in photographs. Small ones disappear. A room by room guide for stagers.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-commissioning-a-mural.html">
+  <a class="jr-item" data-cat="Murals" href="journal-commissioning-a-mural.html">
     <img src="images/work/hearts-graffiti.jpg" alt="Pink and orange layered hearts on a grey plaster wall" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Murals</span>
+      <span class="mono">Murals &middot; 2 min read</span>
       <h2>Commissioning a mural: what to plan before the first brushstroke</h2>
       <p>The wall, the surface, the schedule with other trades, and what to approve before paint touches it.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-art-for-a-hotel-lobby.html">
+  <a class="jr-item" data-cat="Hospitality and production" href="journal-art-for-a-hotel-lobby.html">
     <img src="images/work/harrison-sf.jpg" alt="Large gold, black and blue painting above a curved white sofa in a penthouse living room with a view of the bay" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Hospitality</span>
+      <span class="mono">Hospitality and production &middot; 2 min read</span>
       <h2>Art for a hotel lobby: how to choose the piece guests remember</h2>
       <p>Sightlines, scale, a link to the place, and a schedule that respects the opening date.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-one-large-painting-or-a-gallery-wall.html">
+  <a class="jr-item" data-cat="Sizing and placement" href="journal-one-large-painting-or-a-gallery-wall.html">
     <img src="images/work/skull-spin.jpg" alt="Large multicolour spin painting of a skull above a curved sofa" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; Composition</span>
+      <span class="mono">Sizing and placement &middot; 2 min read</span>
       <h2>One large painting or a gallery wall</h2>
       <p>How each reads in a room, what each takes to get right, and how to decide.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
-  <a class="jr-item" href="journal-working-from-a-clients-reference-image.html">
+  <a class="jr-item" data-cat="Reproduction" href="journal-working-from-a-clients-reference-image.html">
     <img src="images/work/words-black-gold.jpg" alt="Black and silver text painting between two black leather armchairs" loading="lazy">
     <div>
-      <span class="mono">Guide &middot; References</span>
+      <span class="mono">Reproduction &middot; 2 min read</span>
       <h2>Working from a client's reference image</h2>
       <p>What the client really likes in the image, what to tell the studio, and what can be reproduced.</p>
-      <span class="more">Read the guide</span>
+      <span class="more">Read the article</span>
     </div>
   </a>
 </section>
+
+<section class="jr-end">
+  <h2>Have a project in mind?</h2>
+  <p>Custom artwork and hand-painted reproductions, made to order at any size.</p>
+  <div class="btn-row"><a class="btn" href="contact.html">Start a commission</a><a class="btn ghost" href="work.html">See the work</a></div>
+</section>
+
+<script>
+(function(){
+  var list=document.getElementById('jr-list'),bar=document.getElementById('jr-filter'),items=[].slice.call(list.querySelectorAll('.jr-item')),cats=[];
+  items.forEach(function(a){var c=a.getAttribute('data-cat');if(c&&cats.indexOf(c)<0)cats.push(c)});
+  function show(cat){var first=true;items.forEach(function(a){var ok=!cat||a.getAttribute('data-cat')===cat;a.hidden=!ok;a.classList.toggle('feat',ok&&first);if(ok)first=false});
+    [].forEach.call(bar.children,function(b){b.classList.toggle('on',(b.getAttribute('data-cat')||'')===(cat||''))})}
+  function btn(label,cat){var b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('data-cat',cat||'');b.onclick=function(){show(cat)};bar.appendChild(b)}
+  btn('All');cats.sort().forEach(function(c){btn(c,c)});show('');
+})();
+</script>
 
 <footer>
   <div class="wrap">
