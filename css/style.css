@@ -257,8 +257,11 @@ footer .brand{letter-spacing:.02em;font-size:16px;font-weight:700}
 @media(max-width:420px){.nav .brand .brand-sub{display:none}}
 
 /* phone in nav */
-.nav .right{display:flex;align-items:center;justify-content:flex-end;gap:22px}
-.nav-tel{font-size:12px;font-weight:600;letter-spacing:.14em;white-space:nowrap;color:var(--ink);opacity:.85}
-.nav-tel:hover{opacity:1}
+.nav .right{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.nav-ic{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--ink);transition:border-color .2s,background .2s}
+.nav-ic:hover{border-color:var(--ink);background:rgba(0,0,0,.04)}
+.nav-ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.nav .right .btn{margin-left:12px}
 .nav-tel-li{display:none}
-@media(max-width:980px){.nav-tel{display:none}.nav-tel-li{display:block}}
+@media(max-width:980px){.nav-tel-li{display:block}.nav .right{gap:8px}.nav-toggle{margin-left:8px}}
+@media(max-width:420px){.nav-ic{width:34px;height:34px}}
