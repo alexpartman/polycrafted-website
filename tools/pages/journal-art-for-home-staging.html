@@ -48,6 +48,19 @@
 .sd-more a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:16px;line-height:1.35}
 @media(max-height:820px) and (min-width:981px){.sd.t3{display:none}}
 @media(max-width:980px){.ar-wrap{grid-template-columns:1fr}.ar-side{position:static;margin-top:56px}}
+.ar-next{max-width:var(--max);margin:clamp(64px,8vw,120px) auto 0;padding:clamp(40px,5vw,64px) var(--gutter) 0;border-top:1px solid var(--line)}
+.ar-next-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,3.5vw,48px)}
+.ar-next-top h2{font-size:clamp(30px,4vw,56px);max-width:none;line-height:1}
+.ar-next-top a{flex-shrink:0;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.ar-next-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);align-items:start}
+.ar-card{display:block}
+.ar-card img{width:100%;height:auto;display:block;margin-bottom:18px;transition:opacity .25s}
+.ar-card:hover img{opacity:.86}
+.ar-card .mono{display:block;margin-bottom:10px}
+.ar-card b{display:block;font-weight:600;font-size:clamp(20px,1.9vw,27px);line-height:1.12;letter-spacing:-.02em}
+.ar-card .go{display:inline-block;margin-top:14px;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.ar-close{margin-top:clamp(56px,7vw,104px)}
+@media(max-width:820px){.ar-next-grid{grid-template-columns:1fr;gap:40px}.ar-next-top{flex-direction:column;align-items:flex-start;gap:14px}}
 </style>
 
 
@@ -94,13 +107,6 @@
     <img src="images/work/flowers-hallway.jpg" alt="Two large floral paintings on a white hallway wall under a skylight, with wide oak floors" loading="lazy">
     <figcaption>Two floral canvases, the hallway</figcaption>
   </figure>
-  <div class="sd-more">
-    <span class="mono">More from the Journal</span>
-    <a href="journal-commissioning-a-mural.html">Commissioning a mural: what to plan before the first brushstroke</a>
-    <a href="journal-art-for-a-hotel-lobby.html">Art for a hotel lobby: how to choose the piece guests remember</a>
-    <a href="journal-one-large-painting-or-a-gallery-wall.html">One large painting or a gallery wall</a>
-    <a class="all" href="journal.html">&larr; All articles</a>
-  </div>
 </article>
 </div>
 <aside class="ar-side" aria-label="From the studio">
@@ -125,6 +131,30 @@
   </a>
 </aside>
 </div>
+
+<section class="ar-next">
+  <div class="ar-next-top"><h2>Keep reading</h2><a href="journal.html">&larr; All articles</a></div>
+  <div class="ar-next-grid">
+    <a class="ar-card" href="journal-commissioning-a-mural.html">
+      <img src="images/work/hearts-graffiti.jpg" alt="Pink and orange layered hearts on a grey plaster wall" loading="lazy">
+      <span class="mono">Murals &middot; 2 min read</span>
+      <b>Commissioning a mural: what to plan before the first brushstroke</b>
+      <span class="go">Read the article</span>
+    </a>
+    <a class="ar-card" href="journal-art-for-a-hotel-lobby.html">
+      <img src="images/work/harrison-sf.jpg" alt="Large gold, black and blue painting above a curved white sofa in a penthouse living room with a view of the bay" loading="lazy">
+      <span class="mono">Hospitality and production &middot; 2 min read</span>
+      <b>Art for a hotel lobby: how to choose the piece guests remember</b>
+      <span class="go">Read the article</span>
+    </a>
+    <a class="ar-card" href="journal-one-large-painting-or-a-gallery-wall.html">
+      <img src="images/work/skull-spin.jpg" alt="Large multicolour spin painting of a skull above a curved sofa" loading="lazy">
+      <span class="mono">Sizing and placement &middot; 2 min read</span>
+      <b>One large painting or a gallery wall</b>
+      <span class="go">Read the article</span>
+    </a>
+  </div>
+</section>
 
 <section class="ar-close">
   <h2>Staging a property?</h2>
