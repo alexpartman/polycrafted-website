@@ -1,27 +1,35 @@
 ---
 {"title":"Contact | The Polycrafted, Los Angeles","description":"Contact The Polycrafted Art Studio in Los Angeles. Tell us about the room, and Alexander will reply personally.","og":"og-home.jpg"}
 ---
+<link rel="stylesheet" href="css/pop.css">
 <style>
-.ct{max-width:var(--max);margin:0 auto;padding:clamp(56px,8vw,120px) var(--gutter) clamp(64px,8vw,120px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px)}
-.ct h1{font-size:clamp(36px,5vw,72px);max-width:none}
-.ct .lede{margin-top:20px;max-width:44ch}
-.ct .lines{margin-top:40px;display:grid;gap:14px;font-weight:600;font-size:14px}
-.ct .lines span{display:block;font-weight:500;color:var(--ink-2);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
-.ct .lines a{border-bottom:1px solid var(--ink)}
-.ct .form{background:transparent;border:0;padding:0}
-@media(max-width:820px){.ct{grid-template-columns:1fr}}
+body{background:var(--ye)}
+.ct{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,70px);padding:calc(75px + clamp(24px,3vw,50px)) clamp(16px,1.7vw,24px) clamp(60px,7vw,120px);background:var(--ye);align-items:start}
+.who{position:relative;min-height:62vw}
+.who .box{height:46vw}
+.who .strips{left:0;bottom:auto;top:31vw}
+.who .strips span{font-size:clamp(34px,4.7vw,92px)}
+.info{position:absolute;top:45vw;left:0;right:0}
+.info p{font-size:clamp(17px,1.35vw,22px);max-width:36ch}
+.info ul{list-style:none;margin:22px 0 0;padding:0;font-weight:700;font-size:clamp(18px,1.5vw,25px);line-height:1.5}
+.info a{border-bottom:2px solid var(--k)}.info a:hover{background:var(--pk)}
+.ct .form{background:#fff;border:3px solid var(--k);box-shadow:12px 12px 0 var(--k);padding:clamp(20px,2.4vw,40px);max-width:none;color:var(--k);margin:0}
+.ct .form label{font:600 16px/1.3 var(--sans);letter-spacing:0;text-transform:none;color:var(--k);display:block;margin-bottom:6px}
+.ct .form :is(input,select,textarea):not([type=hidden]){font:500 18px/1.3 var(--sans);letter-spacing:0;background:#fff;color:var(--k);border:2px solid var(--k);border-radius:0;padding:12px;width:100%;box-sizing:border-box}
+.ct .form :is(input,select,textarea):focus{outline:4px solid var(--pk);outline-offset:0}
+.ct .form textarea{min-height:150px}
+.ct .form ::placeholder{color:#6b6663}
+.ct .form .tag{border:0;cursor:pointer;font-family:var(--sans);margin-top:10px;font-size:22px;width:auto!important;justify-self:start}
+@media(max-width:820px){.ct{grid-template-columns:1fr;padding-top:96px}.who{min-height:0}.who .box{position:relative;height:104vw}.who .strips{top:78vw}.who .strips span{font-size:min(10.4vw,60px)}.info{position:static;margin-top:20px}.ct .form{box-shadow:7px 7px 0 var(--k);margin-right:7px}}
 </style>
-
+<main class="pop">
 <section class="ct">
-  <div>
-    <div class="mono eyebrow">Contact</div>
-    <h1>Tell us about the room.</h1>
-    <p class="lede">Where it is, what kind of space, and what you have in mind. A photo of the wall is a good start. Alexander replies personally within one business day.</p>
-    <div class="lines">
-      <div><span>Phone</span><a href="tel:+19094366820">(909) 436-6820</a></div>
-      <div><span>Email</span><a href="mailto:info@thepolycrafted.com">info@thepolycrafted.com</a></div>
-      <div><span>Instagram</span><a href="https://www.instagram.com/thepolycrafted/" target="_blank" rel="noopener">@thepolycrafted</a></div>
-      <div><span>Studio</span>Los Angeles, California</div>
+  <div class="who">
+    <div class="box" data-scene="contact"></div>
+    <h1 class="strips"><span>Tell us about</span> <span>the room.</span></h1>
+    <div class="info">
+      <p>Where it is, what kind of space, and what you have in mind. A photo of the wall is a good start. Alexander replies personally within one business day.</p>
+      <ul><li><a href="tel:+19094366820">(909) 436-6820</a></li><li><a href="mailto:info@thepolycrafted.com">info@thepolycrafted.com</a></li><li><a href="https://www.instagram.com/thepolycrafted/" target="_blank" rel="noopener">@thepolycrafted</a></li><li>Los Angeles, California</li></ul>
     </div>
   </div>
   <form class="form" name="contact" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="website" enctype="multipart/form-data" data-success="Received. Alexander will reply within one business day.">
@@ -39,7 +47,9 @@
     <div class="field"><label for="ct-msg">The room and the project</label><textarea id="ct-msg" name="message" required placeholder="Location, type of space, timeline, and what you have in mind"></textarea></div>
     <div class="field"><label for="ct-photo">Photo of the wall (optional)</label><input id="ct-photo" name="photo" type="file" accept="image/*,.pdf"></div>
     <div class="honey" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
-    <button class="btn" type="submit" data-label="Send">Send</button>
+    <button class="tag" type="submit" data-label="Send">Send</button>
     <div class="form-status" role="status"></div>
   </form>
 </section>
+</main>
+<script src="js/pop.js"></script>
