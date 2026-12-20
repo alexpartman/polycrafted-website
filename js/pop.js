@@ -40,12 +40,23 @@
     ['d-climb',[30.3,20,4.4,1.1,-.6,-.5],[17,20,10,1.1,-.6,-.5]],['d-surf',[11,42.5,9.5,1.2,-.9,-.2],[6,35,24,1.2,-.9,-.2]],['d-red',[63,49,8.5,1.5,.5,.8],[66,61,23,1.5,.6,.8]],['d-wave',[86.5,23,6.4,1.1,1,-.4],[80,36,17,1.1,1,-.4]],['d-purple',[43,76,9,1.8,-.2,1.2],[4,62,20,1.8,-.7,.8]]];
   var END=[['sunflower',[1,30,24,.6],[-20,20,62,.6]],['skull',[30,7,21,.6],[46,9,48,.6]],['leopard',[46,38,50,1.2],[12,42,92,1.2]],['d-blue',[58,28,9,1.4],[50,38,24,1.4]],['d-wave',[86,17,7.5,1.2],[10,10,20,1.2]],['d-pink',[22,60,9,1.5],[6,52,24,1.5]]];
   var CARD={change:[['mona',[24,5,50,1],[22,4,54,1]]],fast:[['wave',[8,10,80,.7],[8,8,82,.7]],['d-surf',[46,3,31,1.4],[46,2,32,1.4]]],style:[['bust',[4,9,38,.7],[3,8,38,.7]],['sunflower',[48,8,48,1],[46,9,50,1]]],price:[['d-pink',[10,22,38,1],[6,24,40,1]],['d-red',[53,30,38,1.2],[52,32,40,1.2]]]};
+  Object.assign(CARD,{
+    work:[['sunflower',[78,8,21,.5],[62,4,44,.5]],['skull',[54,6,21,.7],[30,5,38,.7]],['leopard',[37,46,56,1.1],[4,40,100,1.1]],['d-wave',[46,17,7,1.4],[6,14,18,1.4]],['d-climb',[75.2,12,4.6,1.4],[66,8,11,1.4]],['d-purple',[89,50,10,1.6],[78,66,22,1.6]]],
+    wave:[['wave',[42,5,44,.7],[14,5,80,.7]],['d-surf',[62,1,14,1.5],[50,1,30,1.5]],['d-blue',[87,55,11,1.3],[72,60,26,1.3]]],
+    skull:[['bust',[52,7,19,.6],[4,5,42,.6]],['skull',[72,6,22,1],[48,4,48,1]],['d-red',[60,62,13,1.5],[34,44,28,1.5]]],
+    studio:[['bust',[4,6,42,.8],[4,5,46,.8]],['d-climb',[43,12,12,1.4],[46,10,13,1.4]]],
+    contact:[['mona',[16,1,64,1],[17,1,66,1]],['d-wave',[2,12,17,1.5],[1,10,19,1.5]],['d-red',[76,52,23,1.5],[77,50,22,1.5]]],
+    film:[['d-climb',[91,20,5.6,1.4],[80,22,17,1.4]],['d-blue',[58,74,9,1.4],[58,62,26,1.4]],['d-peek',[76,82,11,1.6],[4,52,24,1.6]]],
+    make:[['skull',[53,4,40,.8],[50,6,42,.8]],['sunflower',[4,13,47,1],[2,8,48,1]],['d-purple',[41,46,20,1.5],[38,46,24,1.5]]],
+    how:[['mona',[27,4,50,1],[26,4,50,1]],['d-surf',[4,20,25,1.5],[2,20,27,1.5]]],
+    journal:[['wave',[58,12,40,.6],[34,12,66,.6]],['mona',[40,14,23,1],[4,6,46,1]],['d-surf',[78,4,14,1.5],[68,2,28,1.5]],['d-pink',[89,64,10,1.4],[76,62,22,1.4]]]
+  });
   function place(f){
     var o=f.o,p=small.matches&&o.m?o.m:o.d;if(!p)return;f.p=p;f.e.style.left=p[0]+'%';f.e.style.top=p[1]+'%';f.e.style.width=p[2]+'%';f.e.style.aspectRatio=f.a.w+'/'+f.a.h;
   }
-  var hero=document.getElementById('hero'),fin=document.getElementById('finale'),dive=document.getElementById('dive'),nav=document.querySelector('.nav');
-  HERO.forEach(function(h){fig(hero,h[0],{d:h[1],m:h[2],hero:1})});
-  END.forEach(function(h){fig(fin,h[0],{d:h[1],m:h[2]})});
+  var hero=document.getElementById('hero'),fin=document.getElementById('finale'),dive=document.getElementById('dive'),nav=document.querySelector('.nav'),film=document.querySelector('.film');
+  if(hero)HERO.forEach(function(h){fig(hero,h[0],{d:h[1],m:h[2],hero:1})});
+  if(fin)END.forEach(function(h){fig(fin,h[0],{d:h[1],m:h[2]})});
   document.querySelectorAll('[data-scene]').forEach(function(b){CARD[b.dataset.scene].forEach(function(h){fig(b,h[0],{d:h[1],m:h[2],flat:1})})});
   document.querySelectorAll('[data-imp]').forEach(function(b){var f=fig(b,'d-'+b.dataset.imp,{});f.e.style.inset='0'});
   small.addEventListener('change',function(){figs.forEach(place)});
@@ -83,11 +94,12 @@
   }
   var ft=-1,prev=0;
   function frame(now){
+    if(!document.contains(nav))return;
     var dt=Math.min(.033,(now-prev)/1000||.016),t=now/1000;prev=now;
     if(mx>=0){px=mx/innerWidth*2-1;py=my/innerHeight*2-1;enter(pick(mx,my))}
     cx+=(px-cx)*Math.min(1,dt*5);cy+=(py-cy)*Math.min(1,dt*5);
-    var H=innerHeight,dr=dive.getBoundingClientRect(),p=still?0:Math.min(1,Math.max(0,-dr.top/(dr.height-H))),e=p*p*(3-2*p);
-    nav.classList.toggle('solid',dr.bottom<90);
+    var H=innerHeight,dr=dive?dive.getBoundingClientRect():{top:0,bottom:-1,height:H+1},p=still?0:Math.min(1,Math.max(0,-dr.top/(dr.height-H))),e=p*p*(3-2*p);
+    if(film)nav.classList.toggle('solid',film.getBoundingClientRect().bottom<90);else nav.classList.toggle('solid',dr.bottom<90);
     // nobody touching: one figure at a time opens by itself
     if(!still&&now-last>3500&&now-demoT>2300){demoT=now;if(demo&&demo!==cur)demo.t=0;var v=figs.filter(function(f){return f.on&&f!==demo&&f!==cur&&f.inn});demo=v[Math.random()*v.length|0];if(demo)demo.t=1;var dd=demo;setTimeout(function(){if(dd&&dd!==cur)dd.t=0},1250)}
     if(dr.bottom>0){
@@ -118,8 +130,17 @@
         L.n.style.transform='translate3d('+ax.toFixed(2)+'%,'+ay.toFixed(2)+'%,0) rotate('+r.toFixed(2)+'deg)'+sc;
       });
     });
-    var fi=Math.floor(t*14);if(fi!==ft&&(!still||ft<0||!fc[0].done)){ft=fi;flames(still?0:t);if(fl.naturalWidth)fc[0].done=1}
+    var fi=Math.floor(t*14);if(fc.length&&fi!==ft&&(!still||ft<0||!fc[0].done)){ft=fi;flames(still?0:t);if(fl.naturalWidth)fc[0].done=1}
     requestAnimationFrame(frame);
+  }
+  // photos open full screen; the picture itself is never altered
+  var lb=document.querySelector('.lb');
+  if(lb){
+    var ph=[].slice.call(document.querySelectorAll('.ph[data-lb]')),at=0,im=lb.querySelector('img'),cap=lb.querySelector('p');
+    var go=function(i){at=(i+ph.length)%ph.length;var s=ph[at].querySelector('img');im.src=s.currentSrc||s.src;im.alt=s.alt;cap.textContent=ph[at].parentNode.querySelector('figcaption').textContent};
+    ph.forEach(function(a,i){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey)return;e.preventDefault();go(i);lb.showModal()})});
+    lb.addEventListener('click',function(e){var b=e.target.closest('button');if(b&&b.dataset.go)go(at+ +b.dataset.go);else if(e.target!==im)lb.close()});
+    lb.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(at+1);if(e.key==='ArrowLeft')go(at-1)});
   }
   window.__pop={figs:figs,enter:enter};
   requestAnimationFrame(frame);
