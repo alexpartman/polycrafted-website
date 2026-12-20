@@ -51,92 +51,68 @@
     <div class="right"><a class="nav-ic" href="https://www.instagram.com/thepolycrafted/" target="_blank" rel="noopener" aria-label="Instagram @thepolycrafted"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a><a class="nav-ic" href="tel:+19094366820" aria-label="Call The Polycrafted at (909) 436-6820" title="(909) 436-6820"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.7l1.5 4-2 1.5a12 12 0 0 0 6.200 6.200l1.500-2 4 1.500v2.700a2 2 0 0 1-2.100 2A16.500 16.500 0 0 1 4.600 5.600a2 2 0 0 1 2-2.100z"/></svg></a><a class="btn sm" href="contact.html">Contact</a><button class="nav-toggle" aria-expanded="false">Menu</button></div>
   </div>
 </nav>
+<link rel="stylesheet" href="css/pop.css">
 <style>
-.st-quote{padding:clamp(80px,12vw,180px) var(--gutter) clamp(56px,8vw,120px);text-align:center}
-.st-quote-in{max-width:900px;margin:0 auto}
-.st-quote .mono{margin-bottom:32px;display:block}
-.st-quote blockquote{margin:0;font-weight:600;font-size:clamp(24px,3vw,42px);line-height:1.2;letter-spacing:-.025em}
-.st-quote p{margin:28px auto 0;max-width:64ch;font-size:clamp(16px,1.35vw,19px);line-height:1.65;color:var(--ink-2)}
-.st-sig{margin-top:36px;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
-.st-who{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:44px;text-align:left}
-.st-who img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:18% 30%;filter:grayscale(1)}
-.st-who b{display:block;font-weight:600;font-size:15px}
-.st-who span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-top:3px;font-weight:500}
-.st{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
-.st-row{display:grid;grid-template-columns:1fr 1.4fr;gap:var(--gutter);padding:clamp(56px,7vw,104px) 0;border-top:1px solid var(--line)}
-.st-row:first-of-type{border-top:0}
-.st-row h2{font-size:clamp(30px,3.8vw,52px)}
-.st-row .mono{margin-bottom:16px;display:block}
-.st-row p{font-size:clamp(17px,1.4vw,20px);line-height:1.6;max-width:56ch}
-.st-row p+p{margin-top:1em}
-.st-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;margin-top:8px}
-.st-list div{padding:16px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}
-.st-steps{counter-reset:s}
-.st-steps>div{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
-.st-steps>div::before{counter-increment:s;content:"0" counter(s);font-weight:600;font-size:11px;letter-spacing:.14em;padding-top:5px;color:var(--ink-2)}
-.st-steps b{display:block;font-weight:600;font-size:18px;margin-bottom:4px}
-.st-steps p{font-size:16px;max-width:60ch}
-.st-close{padding:clamp(64px,8vw,120px) var(--gutter);text-align:center;border-top:1px solid var(--line)}
-.st-close h2{max-width:none;font-size:clamp(28px,3.6vw,48px)}
-.st-close .btn-row{justify-content:center;margin-top:28px}
-@media(max-width:820px){.st-row{grid-template-columns:1fr;gap:20px}.st-list{grid-template-columns:1fr}}
+.film{position:relative;height:100vh;height:100svh;overflow:hidden;background:#14110f}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film::after{content:"";position:absolute;inset:0 0 auto;height:130px;pointer-events:none;background:linear-gradient(rgba(0,0,0,.75),transparent)}
+.film .strips span{font-size:clamp(27px,4.4vw,88px)}
+.film button{position:absolute;z-index:5;right:24px;top:84px;background:var(--k);border:0;color:#fff;font:600 16px/1 var(--sans);padding:12px 14px;cursor:pointer}
+.film button:hover{background:var(--pk);color:var(--k)}
+.film .flames{height:26%}.film .strips{bottom:clamp(40px,7vh,80px)}
+.s1{display:grid;grid-template-columns:.8fr 1.05fr;gap:clamp(28px,5vw,90px);align-items:end;padding:clamp(130px,15vw,260px) clamp(16px,1.7vw,24px) clamp(90px,11vw,180px)}
+.s1 figure,.s2 figure{position:relative;margin:0;min-width:0}
+.s1 .s1-lead{font-size:clamp(28px,3.5vw,62px);line-height:1.06;letter-spacing:-.035em;font-weight:600;max-width:17em;margin-bottom:30px}
+.s1 p+p{margin-top:18px}
+.imp.w{bottom:100%;top:auto;margin-bottom:-.5vw;z-index:2}
+.s2{display:flex;gap:24px;padding:0 clamp(16px,1.7vw,24px) clamp(80px,9vw,150px)}
+.s2 .imp.w{aspect-ratio:290/239;width:clamp(80px,10vw,180px);left:30%}
+@media(max-width:820px){.s1{grid-template-columns:1fr}.s2{flex-wrap:wrap;gap:14px;row-gap:60px}.s2 figure{flex:1 0 40%!important}}
 </style>
+<main class="pop">
+<section class="film" id="film">
+  <video src="video/studio.mp4" poster="images/work/studio-film.jpg" autoplay muted loop playsinline aria-label="Film of the studio: paint being laid on canvas, details and finished pieces"></video>
+  <div class="box" data-scene="film"></div>
+  <canvas class="flames" data-flames aria-hidden="true"></canvas>
+  <h1 class="strips"><span>A team of painters</span> <span>who can make</span> <span>anything.</span></h1>
+  <button type="button">Pause</button>
+</section>
 
-<section class="st-quote">
-  <div class="st-quote-in">
-    <div class="mono">The studio</div>
-    <blockquote>Custom art, conceived for the space and made by hand.</blockquote>
-    <p>The Polycrafted was founded by Alexander Partman, a Los Angeles artist with a formal creative background and years of work alongside designers, stagers and developers. He kept meeting the same moment: a professional with a finished room, a clear idea of the piece that belonged on the wall, and no one to make it at the right scale, in the right time, without compromise. The studio exists to be that answer. It was built for professionals first, interior designers, staging companies, hotels and production, and for the private clients they bring with them.</p>
-    <p>The Polycrafted is a creative studio specialising in custom artwork for interiors. We design and produce large-scale paintings, murals, sculpture and one-off furniture and objects, each conceived for a specific space and executed by hand, from an original composition to a piece created in the spirit of a reference you bring us. Every project begins with a custom artwork consultation: we study the room, its light and its proportions, and translate your vision into a proposal you can see, rendered in place, with a fixed price and a lead time. From concept to installation, the studio takes care of everything. If you can picture it on the wall, we can make it real.</p>
-    <div class="st-sig">The Polycrafted &middot; Los Angeles</div>
+<section class="s1">
+  <figure><i class="imp w" data-imp="pink" style="left:14%;width:clamp(90px,12vw,210px)"></i><span class="ph"><img src="images/work/making-impasto.jpg" alt="Brush laying thick pink, orange and yellow paint on canvas" width="665" height="1182"></span></figure>
+  <div>
+    <p class="s1-lead">Designers, stagers and hotels come to us with an idea. We paint it, build it and hang it.</p>
+    <p>The Polycrafted is an art studio in Los Angeles, founded by Alexander Partman. It is set up for professionals first, and for the private clients they bring.</p>
+    <p>There is no gallery and no artist rep in between, so your budget goes into the work.</p>
   </div>
 </section>
 
-<div class="st">
-  <section class="st-row">
-    <div><span class="mono">The studio</span><h2>What we do</h2></div>
-    <div>
-      <p>The Polycrafted makes art for specific interiors. Large-scale paintings, diamond dust on canvas, murals painted on site, sculpture, one-off furniture and objects. Every piece is designed with the room it will live in, not placed in it afterwards, and every piece is made once.</p>
-      <p>The studio is led by Alexander Partman, painter, working from Los Angeles for residences and projects across Southern California and beyond.</p>
-    </div>
-  </section>
-
-  <section class="st-row">
-    <div><span class="mono">How we work</span><h2>From the room to the wall</h2></div>
-    <div class="st-steps">
-      <div><div><b>A conversation about the space</b><p>Plans or photos, the palette, the light, the client. Alexander advises on scale, placement, medium and composition.</p></div></div>
-      <div><div><b>A proposal you can see</b><p>The concept, a photoreal render of the piece in the actual room at true scale, and a fixed price with lead time. Revised until it is right, before anything is committed.</p></div></div>
-      <div><div><b>Made by hand</b><p>The piece is painted, built or sculpted in the Los Angeles studio. Original composition, archival materials, diamond dust finish where it belongs.</p></div></div>
-      <div><div><b>Delivered and installed</b><p>Crated, delivered and hung by the studio. The room is left as it was found, with the piece on the wall.</p></div></div>
-    </div>
-  </section>
-
-  <section class="st-row">
-    <div><span class="mono">Who we work with</span><h2>Professionals first</h2></div>
-    <div>
-      <p>The studio works alongside the people responsible for an interior, and takes on a limited number of projects each year.</p>
-      <div class="st-list">
-        <div>Interior designers</div><div>Architects</div>
-        <div>Staging companies</div><div>Hotels and hospitality</div>
-        <div>Music and production</div><div>Private residences</div>
-        <div>Developers and commercial</div><div>Collectors</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="st-row">
-    <div><span class="mono">What to expect</span><h2>Bring a reference. Leave with a piece that is yours.</h2></div>
-    <div>
-      <p>Most projects start with something you already love: a painting seen in a hotel, a style, an era, a mood board, a photograph on your phone. The studio takes that reference as the starting point and creates a new piece in its spirit, with the subject, the palette, the scale and the composition adapted to your space. Change what needs changing, keep what you fell for. The result is a work made for your wall, not a copy of someone else's.</p>
-      <p>Images you own, and works in the public domain, can be reproduced faithfully by hand at any scale. In every case you see the piece in your room before it exists, and you receive a fixed price and a lead time before you commit. Diamond dust, the studio's signature finish, catches light from every angle and changes as you move through the room.</p>
-    </div>
-  </section>
-</div>
-
-<section class="st-close">
-  <h2>Start with the room.</h2>
-  <div class="btn-row"><a class="btn" href="contact.html">Contact the studio</a><a class="btn ghost" href="work.html">See the work</a></div>
+<section class="s2" aria-label="Details of finished work">
+    <figure style="flex:0.6667 1 0"><span class="ph"><img src="images/work/swirl-detail.jpg" width="1024" height="1536" alt="Close detail of layered grey and white brush strokes on a black ground" loading=lazy></span></figure>
+    <figure style="flex:1.0032 1 0"><i class="imp w" data-imp="red"></i><span class="ph"><img src="images/work/harrison-trunks.jpg" width="1242" height="1238" alt="Stack of white trunks hand-lettered in black" loading=lazy></span></figure>
+    <figure style="flex:0.6667 1 0"><span class="ph"><img src="images/work/hearts-graffiti-angle.jpg" width="724" height="1086" alt="hearts graffiti angle painting in an interior" loading=lazy></span></figure>
+    <figure style="flex:1.0000 1 0"><span class="ph"><img src="images/work/couple-red.jpg" width="886" height="886" alt="Painting of a seated couple in black, pink and red between two leather chairs" loading=lazy></span></figure>
 </section>
+
+<section class="deal">
+  <div class="c c-y"><div class="box" data-scene="make"></div><div class="tx"><h2>What we make</h2><p>Original paintings, hand-painted reproductions, murals, series for hotels and film sets, sculpture, furniture and objects.</p></div></div>
+  <div class="c c-p"><div class="box" data-scene="how"></div><div class="tx"><h2>How it works</h2><p>Send a photo of the wall. You get a proposal with a fixed price. We paint it by hand, deliver it and install it.</p></div></div>
+</section>
+<section class="end" id="end">
+  <div class="stage" id="finale"><img class="room" src="images/pop/room.webp" alt="" loading="lazy"></div>
+  <canvas class="flames" data-flames aria-hidden="true"></canvas>
+  <div class="title"><h2><span>Got an idea?</span> <span>Show us.</span></h2><a class="tag" href="contact.html">Start a commission</a></div>
+</section>
+</main>
+<script src="js/pop.js"></script>
+<script>
+(function(){
+  var f=document.getElementById('film'),v=f.querySelector('video'),b=f.querySelector('button');
+  function l(){b.textContent=v.paused?'Play':'Pause'}
+  b.addEventListener('click',function(){v.paused?v.play():v.pause()});v.addEventListener('play',l);v.addEventListener('pause',l);
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)v.pause();l();
+})();
+</script>
 
 <footer>
   <div class="wrap">
