@@ -71,10 +71,10 @@ for fn in sorted(os.listdir(SRC)):
     if meta.get('schema'):
         schema = '<script type="application/ld+json">\n' + json.dumps(meta['schema'], indent=1) + '\n</script>\n'
     if fn.startswith('journal-'):
-        imps = ['wave', 'surf', 'red', 'purple', 'pink', 'blue', 'peek']
+        imps = ['can', 'eye', 'glove', 'lips', 'heart', 'bolt', 'tube']
         body = body.replace('</style>', '</style>\n<link rel="stylesheet" href="css/pop.css">', 1)
         body = body.replace('<header class="ar-head">', '<header class="ar-head"><i class="imp a" data-imp="%s" style="left:auto;bottom:auto"></i>' % imps[sum(map(ord, fn)) % 7], 1)
-        body = body.rstrip() + '\n<script src="js/pop.js"></script>'
+        body = '<div class="loft" aria-hidden="true"><img src="images/pop/room.webp" alt=""></div>\n' + body.rstrip() + '\n<script src="js/pop.js"></script>'
     html = HEAD.format(title=meta['title'], description=meta['description'], slug=fn, canon=('' if fn=='index.html' else fn), og=meta.get('og', 'og-home.jpg'), schema=schema)
     if fn in ('thank-you.html','session.html','private.html','home-v1.html','home-v2.html'): html = html.replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"')
     html += NAV + '\n' + body.strip() + '\n\n' + FOOTER + '\n</body>\n</html>\n'
