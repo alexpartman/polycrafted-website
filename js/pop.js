@@ -87,6 +87,9 @@
   document.querySelectorAll('[data-imp]').forEach(function(b){var f=fig(b,'d-'+b.dataset.imp,{});f.e.style.inset='0'});
   small.addEventListener('change',function(){figs.forEach(place)});
 
+  // home: the commission button moves into the bar once the big one has scrolled away
+  var cta=dive&&nav.querySelector('.right .btn');if(cta){cta.innerHTML='<span>Start a commission</span><span>Commission</span>';cta.setAttribute('aria-label','Start a commission');cta.classList.add('cta')}
+
   // ---- pinned scenes ----
   var loft=document.querySelector('.loft img'),root=document.documentElement,end=document.getElementById('end'),decks=[],slaps=[];
   function cl(v){return v<0?0:v>1?1:v} function ez(v){return 1-Math.pow(1-v,3)} function back(v){var c=1.55;return 1+(c+1)*Math.pow(v-1,3)+c*Math.pow(v-1,2)}
@@ -229,10 +232,11 @@
     var dt=Math.min(.033,(now-prev)/1000||.016),t=now/1000;prev=now;
     if(mx>=0){px=mx/innerWidth*2-1;py=my/innerHeight*2-1;enter(pick(mx,my))}
     cx+=(px-cx)*Math.min(1,dt*5);cy+=(py-cy)*Math.min(1,dt*5);
-    var H=innerHeight,dr=dive?dive.getBoundingClientRect():{top:0,bottom:-1,height:H+1},p=still?0:Math.min(1,Math.max(0,-dr.top/(H*1.5))),e=p*p*(3-2*p);
+    var H=innerHeight,dr=dive?dive.getBoundingClientRect():{top:0,bottom:-1,height:H+1},p=still?0:Math.min(1,Math.max(0,-dr.top/(H*.75))),e=p*p*(3-2*p);
     if(film)nav.classList.toggle('solid',film.getBoundingClientRect().bottom<90);else nav.classList.toggle('solid',dr.bottom<90);
     // nobody touching: one figure at a time opens by itself
     if(!still&&now-last>3500&&now-demoT>2300){demoT=now;if(demo&&demo!==cur)demo.t=0;var v=figs.filter(function(f){return f.on&&f!==demo&&f!==cur&&f.inn});demo=v[Math.random()*v.length|0];if(demo)demo.t=1;var dd=demo;setTimeout(function(){if(dd&&dd!==cur)dd.t=0},1250)}
+    if(cta)nav.classList.toggle('cta-on',-dr.top>H*(still?.8:.25));
     if(dr.bottom>0){
       hero.firstElementChild.style.transform='translate3d('+(-cx*.7)+'%,'+(-cy*.5+e*17)+'%,0) scale('+(1+e*e*5.2)+')';
       var tt=document.querySelector('.view .title');tt.style.transform='translate3d(0,'+(e*130)+'%,0)';tt.style.opacity=Math.max(0,1-p*2.6);tt.style.visibility=p>.4?'hidden':'visible';
